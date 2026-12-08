@@ -59,6 +59,10 @@ void Error_Handler(void);
 /* Private defines -----------------------------------------------------------*/
 #define BUTTON_USR_Pin GPIO_PIN_0
 #define BUTTON_USR_GPIO_Port GPIOA
+#define SERVO_1_Pin GPIO_PIN_6
+#define SERVO_1_GPIO_Port GPIOA
+#define SERVO_2_Pin GPIO_PIN_7
+#define SERVO_2_GPIO_Port GPIOA
 #define LED_GREEN_Pin GPIO_PIN_12
 #define LED_GREEN_GPIO_Port GPIOD
 #define LED_ORANGE_Pin GPIO_PIN_13
