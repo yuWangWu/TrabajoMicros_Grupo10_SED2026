@@ -1,5 +1,8 @@
 #include "servo.hpp"
-#include <cmath>
+
+void Servo::init(void) {
+    HAL_TIM_PWM_Start(htim, channel);
+}
 
 uint8_t Servo::goto_degrees(float __degrees, uint8_t __truncate) {
     if ((__degrees < degrees_min || __degrees > degrees_max) && !__truncate) return 1;

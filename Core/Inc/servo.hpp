@@ -19,6 +19,8 @@ class Servo {
 public:
     Servo(TIM_HandleTypeDef *__htim, uint32_t __ch) : htim(__htim), channel(__ch) {}
 
+    void init(void);
+
     uint8_t goto_degrees(float __degrees, uint8_t __truncate = 1);
     uint8_t goto_percentage(float __percentage, uint8_t __truncate = 1);
 };
